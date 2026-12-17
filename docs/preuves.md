@@ -38,3 +38,13 @@ Le contrat `Gold` n'existe pas dans le jeu de données : l'API renvoie donc une 
 
 - Sur l'échantillon, les contrats mensuels (`Month-to-month`) ont un taux de résiliation d'environ 47 %, contre environ 24 % pour les contrats annuels (`One year`). Le taux de résiliation est donc plus élevé pour les contrats sans engagement.
 - L'échantillon est synthétique (50 clients générés), donc ces chiffres servent à vérifier le fonctionnement de l'API, pas à tirer une conclusion commerciale.
+
+## Cible Prometheus
+
+La cible `api` est collectée par Prometheus (page `Status > Targets`, voir `prometheus-targets.png`) :
+
+```
+scrapePool  health  scrapeUrl
+----------  ------  ---------
+api         up      http://api:8000/metrics
+```
