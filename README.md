@@ -49,7 +49,7 @@ docker compose down
 ## Version remise
 
 - Tag : `v1.0.0`
-- Commit : `<hash du commit>`
+- Commit : `16f298f`
 
 ## Structure du dépôt
 
