@@ -48,3 +48,6 @@ scrapePool  health  scrapeUrl
 ----------  ------  ---------
 api         up      http://api:8000/metrics
 ```
+## Tableau de bord Grafana
+
+Le tableau de bord « Telco API - Observabilité » affiche le trafic, les erreurs et la latence p95 pendant le rejeu de trafic (voir `grafana-dashboard.png`).
