@@ -1,0 +1,7 @@
+.git
+.gitignore
+docs
+scripts
+monitoring
+data/telco_full.csv
+**/__pycache__

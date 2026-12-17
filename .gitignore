@@ -1,0 +1,4 @@
+data/telco_full.csv
+__pycache__/
+*.pyc
+.venv/
